@@ -1,0 +1,13 @@
+﻿using Microsoft.AspNetCore.Identity;
+
+namespace Madely.Domain.Entities
+{
+    public class AppUser : IdentityUser<int>
+    {
+        public string Name { get; set; } = string.Empty;
+
+        public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
+
+        public Store? Store { get; set; }
+    }
+}

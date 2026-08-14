@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Madely.API/Madely.API.csproj" />
+  <Project Path="Madely.Application/Madely.Application.csproj" />
+  <Project Path="Madely.Domain/Madely.Domain.csproj" />
+  <Project Path="Madely.Infrastructure/Madely.Infrastructure.csproj" />
+</Solution>

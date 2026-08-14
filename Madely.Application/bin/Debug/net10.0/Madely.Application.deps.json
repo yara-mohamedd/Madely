@@ -1,0 +1,125 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Madely.Application/1.0.0": {
+        "dependencies": {
+          "Madely.Domain": "1.0.0",
+          "Swashbuckle.AspNetCore": "10.2.2",
+          "Swashbuckle.AspNetCore.Swagger": "10.2.2"
+        },
+        "runtime": {
+          "Madely.Application.dll": {}
+        }
+      },
+      "Microsoft.OpenApi/2.7.5": {
+        "runtime": {
+          "lib/net8.0/Microsoft.OpenApi.dll": {
+            "assemblyVersion": "2.7.5.0",
+            "fileVersion": "2.7.5.0"
+          }
+        }
+      },
+      "Swashbuckle.AspNetCore/10.2.2": {
+        "dependencies": {
+          "Swashbuckle.AspNetCore.Swagger": "10.2.2",
+          "Swashbuckle.AspNetCore.SwaggerGen": "10.2.2",
+          "Swashbuckle.AspNetCore.SwaggerUI": "10.2.2"
+        }
+      },
+      "Swashbuckle.AspNetCore.Swagger/10.2.2": {
+        "dependencies": {
+          "Microsoft.OpenApi": "2.7.5"
+        },
+        "runtime": {
+          "lib/net10.0/Swashbuckle.AspNetCore.Swagger.dll": {
+            "assemblyVersion": "10.2.2.0",
+            "fileVersion": "10.2.2.2711"
+          }
+        }
+      },
+      "Swashbuckle.AspNetCore.SwaggerGen/10.2.2": {
+        "dependencies": {
+          "Swashbuckle.AspNetCore.Swagger": "10.2.2"
+        },
+        "runtime": {
+          "lib/net10.0/Swashbuckle.AspNetCore.SwaggerGen.dll": {
+            "assemblyVersion": "10.2.2.0",
+            "fileVersion": "10.2.2.2711"
+          }
+        }
+      },
+      "Swashbuckle.AspNetCore.SwaggerUI/10.2.2": {
+        "runtime": {
+          "lib/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll": {
+            "assemblyVersion": "10.2.2.0",
+            "fileVersion": "10.2.2.2711"
+          }
+        }
+      },
+      "Madely.Domain/1.0.0": {
+        "dependencies": {
+          "Swashbuckle.AspNetCore": "10.2.2",
+          "Swashbuckle.AspNetCore.Swagger": "10.2.2"
+        },
+        "runtime": {
+          "Madely.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Madely.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.OpenApi/2.7.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0FA67RSnRM4tcBKqiqVu/HPdZ9+QOKbmeRjxRUGTCjPU4C0bmUhd97Dso7Yild5P7nOV6GxJ2xrK0Kv/O9xp0w==",
+      "path": "microsoft.openapi/2.7.5",
+      "hashPath": "microsoft.openapi.2.7.5.nupkg.sha512"
+    },
+    "Swashbuckle.AspNetCore/10.2.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-vgXTCFRbRlfCJHE9zAhgd1QJR4AEoEuYm+i7E4xeqa/WNI77JHnNG21/NXdnK5tgpJeQ7pzp/vNYvTpMZDEd1A==",
+      "path": "swashbuckle.aspnetcore/10.2.2",
+      "hashPath": "swashbuckle.aspnetcore.10.2.2.nupkg.sha512"
+    },
+    "Swashbuckle.AspNetCore.Swagger/10.2.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XftCYHVoKpi1PO4FjZN4LqFgvcSJPAojTOBCokkEcJLitfAYbaLya1i1XjirnNd7pykK9Nedk3IANyGLVDbYSQ==",
+      "path": "swashbuckle.aspnetcore.swagger/10.2.2",
+      "hashPath": "swashbuckle.aspnetcore.swagger.10.2.2.nupkg.sha512"
+    },
+    "Swashbuckle.AspNetCore.SwaggerGen/10.2.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-c0iLanVdOSs0JSmd3Oj8HObTgTsTP4UecynmaFrVTvX+76hnyLciA6Vb1oetmVjdQTpRJUzJlx/H19p8bLjVlg==",
+      "path": "swashbuckle.aspnetcore.swaggergen/10.2.2",
+      "hashPath": "swashbuckle.aspnetcore.swaggergen.10.2.2.nupkg.sha512"
+    },
+    "Swashbuckle.AspNetCore.SwaggerUI/10.2.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-DVpnuuBQxh95eo+2gQ/HXxrl91Fhe9JIWUW0KxiTV+nLFoJTCyUaJsKpB7kdowDHDk3qnGqF3sZaGrCmAhWCwg==",
+      "path": "swashbuckle.aspnetcore.swaggerui/10.2.2",
+      "hashPath": "swashbuckle.aspnetcore.swaggerui.10.2.2.nupkg.sha512"
+    },
+    "Madely.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

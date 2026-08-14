@@ -1,0 +1,15 @@
+C:\Users\ELMOHANDES\source\repos\Madely\Madely.Application\bin\Debug\net10.0\Madely.Application.deps.json
+C:\Users\ELMOHANDES\source\repos\Madely\Madely.Application\bin\Debug\net10.0\Madely.Application.dll
+C:\Users\ELMOHANDES\source\repos\Madely\Madely.Application\bin\Debug\net10.0\Madely.Application.pdb
+C:\Users\ELMOHANDES\source\repos\Madely\Madely.Application\bin\Debug\net10.0\Madely.Domain.dll
+C:\Users\ELMOHANDES\source\repos\Madely\Madely.Application\bin\Debug\net10.0\Madely.Domain.pdb
+C:\Users\ELMOHANDES\source\repos\Madely\Madely.Application\obj\Debug\net10.0\Madely.Application.csproj.AssemblyReference.cache
+C:\Users\ELMOHANDES\source\repos\Madely\Madely.Application\obj\Debug\net10.0\Madely.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ELMOHANDES\source\repos\Madely\Madely.Application\obj\Debug\net10.0\Madely.Application.AssemblyInfoInputs.cache
+C:\Users\ELMOHANDES\source\repos\Madely\Madely.Application\obj\Debug\net10.0\Madely.Application.AssemblyInfo.cs
+C:\Users\ELMOHANDES\source\repos\Madely\Madely.Application\obj\Debug\net10.0\Madely.Application.csproj.CoreCompileInputs.cache
+C:\Users\ELMOHANDES\source\repos\Madely\Madely.Application\obj\Debug\net10.0\Madely.A.E93B4C98.Up2Date
+C:\Users\ELMOHANDES\source\repos\Madely\Madely.Application\obj\Debug\net10.0\Madely.Application.dll
+C:\Users\ELMOHANDES\source\repos\Madely\Madely.Application\obj\Debug\net10.0\refint\Madely.Application.dll
+C:\Users\ELMOHANDES\source\repos\Madely\Madely.Application\obj\Debug\net10.0\Madely.Application.pdb
+C:\Users\ELMOHANDES\source\repos\Madely\Madely.Application\obj\Debug\net10.0\ref\Madely.Application.dll

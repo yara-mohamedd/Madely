@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "bHWgUpgqMO4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Domain\\Madely.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ELMOHANDES\\.nuget\\packages\\microsoft.extensions.apidescription.server\\10.0.0\\microsoft.extensions.apidescription.server.10.0.0.nupkg.sha512",
+    "C:\\Users\\ELMOHANDES\\.nuget\\packages\\microsoft.openapi\\2.7.5\\microsoft.openapi.2.7.5.nupkg.sha512",
+    "C:\\Users\\ELMOHANDES\\.nuget\\packages\\swashbuckle.aspnetcore\\10.2.2\\swashbuckle.aspnetcore.10.2.2.nupkg.sha512",
+    "C:\\Users\\ELMOHANDES\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\10.2.2\\swashbuckle.aspnetcore.swagger.10.2.2.nupkg.sha512",
+    "C:\\Users\\ELMOHANDES\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\10.2.2\\swashbuckle.aspnetcore.swaggergen.10.2.2.nupkg.sha512",
+    "C:\\Users\\ELMOHANDES\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\10.2.2\\swashbuckle.aspnetcore.swaggerui.10.2.2.nupkg.sha512"
+  ],
+  "logs": []
+}
