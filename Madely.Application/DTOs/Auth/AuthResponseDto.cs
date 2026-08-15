@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Madely.Application.DTOs.Auth
+﻿namespace Madely.Application.DTOs.Auth
 {
     public class AuthResponseDto
     {
@@ -11,5 +7,7 @@ namespace Madely.Application.DTOs.Auth
         public string Email { get; set; } = string.Empty;
 
         public string Role { get; set; } = string.Empty;
+
+        public int UserId { get; set; }
     }
 }

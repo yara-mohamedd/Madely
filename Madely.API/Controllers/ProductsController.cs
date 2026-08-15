@@ -1,7 +1,7 @@
-﻿using Madely.Application.DTOs.NewFolder;
+﻿using Madely.API.Extensions;
 using Madely.Application.DTOs.Products;
 using Madely.Application.Interfaces.Services;
-using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace Madely.API.Controllers
@@ -10,7 +10,6 @@ namespace Madely.API.Controllers
     [ApiController]
     public class ProductsController : ControllerBase
     {
-
         private readonly IProductService _service;
 
         public ProductsController(IProductService service)
@@ -22,35 +21,50 @@ namespace Madely.API.Controllers
         public async Task<IActionResult> GetAllAsync()
         {
             return Ok(await _service.GetAllAsync());
-
         }
 
         [HttpGet("{id}")]
-        public async Task<IActionResult> GetByIdAsync (int id)
+        public async Task<IActionResult> GetByIdAsync(int id)
         {
-            return Ok(_service.GetByIdAsync(id));
+            var product = await _service.GetByIdAsync(id);
+
+            if (product == null)
+                return NotFound();
+
+            return Ok(product);
         }
 
+        [Authorize(Roles = "Seller")]
         [HttpPost]
         public async Task<IActionResult> Create(CreateProductDto dto)
         {
-            await _service.CreateProductAsync(dto);
+            var sellerId = User.GetUserId();
+
+            await _service.CreateProductAsync(dto, sellerId);
 
             return Ok();
         }
 
+        [Authorize(Roles = "Seller")]
         [HttpPut("{id}")]
-        public async Task<IActionResult> Update(int id, UpdateProductDto dto)
+        public async Task<IActionResult> Update(
+            int id,
+            UpdateProductDto dto)
         {
-            await _service.updateProductAsync(id, dto);
+            var sellerId = User.GetUserId();
+
+            await _service.UpdateProductAsync(id, dto, sellerId);
 
             return NoContent();
         }
 
+        [Authorize(Roles = "Seller")]
         [HttpDelete("{id}")]
         public async Task<IActionResult> Delete(int id)
         {
-            await _service.DeleteProduct(id);
+            var sellerId = User.GetUserId();
+
+            await _service.DeleteProductAsync(id, sellerId);
 
             return NoContent();
         }

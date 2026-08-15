@@ -1,19 +1,36 @@
-﻿using Madely.Application.Interfaces.Services;
-using Microsoft.AspNetCore.Http;
+﻿using Madely.Application.DTOs.Auth;
+using Madely.Application.Interfaces.Services;
 using Microsoft.AspNetCore.Mvc;
 
 namespace Madely.API.Controllers
 {
-    [Route("api/[controller]")]
     [ApiController]
+    [Route("api/[controller]")]
     public class AuthController : ControllerBase
     {
+        private readonly IAuthService _authService;
 
-        private readonly IAuthService _service;
-
-        public AuthController(IAuthService service)
+        public AuthController(IAuthService authService)
         {
-            _service = service;
+            _authService = authService;
+        }
+
+        [HttpPost("register")]
+        public async Task<IActionResult> Register(RegisterDto dto)
+        {
+            await _authService.RegisterAsync(dto);
+
+            return Ok(new
+            {
+                message = "User registered successfully."
+            });
+        }
+        [HttpPost("login")]
+        public async Task<IActionResult> Login(LoginDto dto)
+        {
+            var result = await _authService.LoginAsync(dto);
+
+            return Ok(result);
         }
     }
 }

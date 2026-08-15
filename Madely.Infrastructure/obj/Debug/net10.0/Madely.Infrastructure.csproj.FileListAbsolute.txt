@@ -17,3 +17,4 @@ C:\Users\ELMOHANDES\source\repos\Madely\Madely.Infrastructure\obj\Debug\net10.0\
 C:\Users\ELMOHANDES\source\repos\Madely\Madely.Infrastructure\obj\Debug\net10.0\Madely.Infrastructure.pdb
 C:\Users\ELMOHANDES\source\repos\Madely\Madely.Infrastructure\obj\Debug\net10.0\Madely.Infrastructure.genruntimeconfig.cache
 C:\Users\ELMOHANDES\source\repos\Madely\Madely.Infrastructure\obj\Debug\net10.0\ref\Madely.Infrastructure.dll
+C:\Users\ELMOHANDES\source\repos\Madely\Madely.Infrastructure\obj\Debug\net10.0\Madely.Infrastructure.sourcelink.json

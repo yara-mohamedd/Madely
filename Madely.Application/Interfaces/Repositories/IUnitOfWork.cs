@@ -12,10 +12,12 @@ namespace Madely.Application.Interfaces.Repositories
         IGenericRepository<Store> Stores { get; }
         IGenericRepository<Product> Products { get; }
 
-
+        ICartRepository CartRepository { get; }
         IGenericRepository<AppUser> Users { get; }
 
+        IGenericRepository<Cart> Carts { get; }
 
+        IGenericRepository<CartItem> CartItems { get; }
         Task<int> CompleteAsync();
         }
     

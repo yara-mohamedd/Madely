@@ -13,3 +13,4 @@ C:\Users\ELMOHANDES\source\repos\Madely\Madely.Application\obj\Debug\net10.0\Mad
 C:\Users\ELMOHANDES\source\repos\Madely\Madely.Application\obj\Debug\net10.0\refint\Madely.Application.dll
 C:\Users\ELMOHANDES\source\repos\Madely\Madely.Application\obj\Debug\net10.0\Madely.Application.pdb
 C:\Users\ELMOHANDES\source\repos\Madely\Madely.Application\obj\Debug\net10.0\ref\Madely.Application.dll
+C:\Users\ELMOHANDES\source\repos\Madely\Madely.Application\obj\Debug\net10.0\Madely.Application.sourcelink.json

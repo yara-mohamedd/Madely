@@ -10,3 +10,4 @@ C:\Users\ELMOHANDES\source\repos\Madely\Madely.Domain\obj\Debug\net10.0\refint\M
 C:\Users\ELMOHANDES\source\repos\Madely\Madely.Domain\obj\Debug\net10.0\Madely.Domain.pdb
 C:\Users\ELMOHANDES\source\repos\Madely\Madely.Domain\obj\Debug\net10.0\ref\Madely.Domain.dll
 C:\Users\ELMOHANDES\source\repos\Madely\Madely.Domain\obj\Debug\net10.0\Madely.Domain.csproj.AssemblyReference.cache
+C:\Users\ELMOHANDES\source\repos\Madely\Madely.Domain\obj\Debug\net10.0\Madely.Domain.sourcelink.json

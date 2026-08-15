@@ -1,12 +1,15 @@
-﻿using Madely.Application.DTOs.Store;
+﻿using Madely.API.Extensions;
+using Madely.Application.DTOs.Store;
 using Madely.Application.Interfaces.Services;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
 namespace Madely.API.Controllers
 {
-    [Route("api/[controller]")]
+    [Authorize]
     [ApiController]
+    [Route("api/[controller]")]
     public class StoresController : ControllerBase
     {
         private readonly IStoreService _service;
@@ -28,12 +31,18 @@ namespace Madely.API.Controllers
             return Ok( await _service.GetByIdAsync(id));
         }
 
-        [HttpPut]
-    public async Task<IActionResult> Create(CreateStoreDto dto)
+        [Authorize(Roles = "Seller")]
+        [HttpPost]
+        public async Task<IActionResult> Create(CreateStoreDto dto)
         {
-            await _service.create(dto);
+            var sellerId = User.GetUserId();
 
-            return Ok();
+            await _service.CreateAsync(dto, sellerId);
+
+            return Ok(new
+            {
+                message = "Store created successfully."
+            });
         }
 
         [HttpPut("{id}")]

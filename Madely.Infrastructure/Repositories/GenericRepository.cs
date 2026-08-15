@@ -3,6 +3,7 @@ using Madely.Infrastructure.Persistence;
 using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
+using System.Linq.Expressions;
 using System.Text;
 
 namespace Madely.Infrastructure.Repositories
@@ -40,6 +41,12 @@ namespace Madely.Infrastructure.Repositories
         public void Update(T entity)
         {
             _dbSet.Update(entity);
+        }
+
+        public async Task<T?> FirstOrDefaultAsync(
+     Expression<Func<T, bool>> predicate)
+        {
+            return await _dbSet.FirstOrDefaultAsync(predicate);
         }
     }
 }

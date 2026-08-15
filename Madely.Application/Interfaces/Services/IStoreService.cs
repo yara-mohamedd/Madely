@@ -14,7 +14,7 @@ namespace Madely.Application.Interfaces.Services
 
         Task UpdateStoreAsync(UpdateStoreDto dto, int id);
 
-        Task create(CreateStoreDto dto);
+        Task CreateAsync(CreateStoreDto dto, int sellerId);
 
         Task DeleteAsync(int id);
         Task updateAsync(int id, UpdateStoreDto dto);

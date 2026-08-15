@@ -9,5 +9,7 @@ namespace Madely.Domain.Entities
         public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
 
         public Store? Store { get; set; }
+        public Cart? Cart { get; set; }
+
     }
 }

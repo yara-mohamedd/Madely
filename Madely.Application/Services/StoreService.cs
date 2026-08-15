@@ -20,22 +20,26 @@ namespace Madely.Application.Services
 
         }
 
-        public async Task create(CreateStoreDto dto)
+        public async Task CreateAsync(CreateStoreDto dto, int sellerId)
         {
+            var existingStore =
+                await _unitOfWork.Stores.FirstOrDefaultAsync(
+                    s => s.SellerId == sellerId);
+
+            if (existingStore != null)
+                throw new Exception("Seller already has a store.");
+
             var store = new Store
             {
                 Name = dto.Name,
-                Description = dto.Description
+                Description = dto.Description,
+                SellerId = sellerId
             };
 
             await _unitOfWork.Stores.AddAsync(store);
 
             await _unitOfWork.CompleteAsync();
-
-
-
         }
-
         public async Task DeleteAsync(int id)
         {
             var store = await _unitOfWork.Stores.GetByIdAsync( id);

@@ -1,24 +1,24 @@
-﻿using Madely.Application.DTOs.NewFolder;
-using Madely.Application.DTOs.Products;
-using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using Madely.Application.DTOs.Products;
 
 namespace Madely.Application.Interfaces.Services
 {
     public interface IProductService
     {
+        Task<IEnumerable<ProductResponseDto>> GetAllAsync();
 
-        Task<IEnumerable<ProductResponseDto>> GetAllAsync ();
+        Task<ProductResponseDto?> GetByIdAsync(int id);
 
-        Task<ProductResponseDto> GetByIdAsync (int id);
+        Task CreateProductAsync(
+            CreateProductDto dto,
+            int sellerId);
 
-        Task CreateProductAsync(CreateProductDto dto);
+        Task UpdateProductAsync(
+            int id,
+            UpdateProductDto dto,
+            int sellerId);
 
-        Task updateProductAsync  ( int id , UpdateProductDto dto);
-
-        Task DeleteProduct (int id );
-
-
+        Task DeleteProductAsync(
+            int id,
+            int sellerId);
     }
 }
