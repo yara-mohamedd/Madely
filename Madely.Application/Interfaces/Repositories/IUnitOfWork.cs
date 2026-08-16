@@ -18,6 +18,11 @@ namespace Madely.Application.Interfaces.Repositories
         IGenericRepository<Cart> Carts { get; }
 
         IGenericRepository<CartItem> CartItems { get; }
+        IGenericRepository<Order> Orders { get; }
+
+        IGenericRepository<OrderItem> OrderItems { get; }
+
+        IOrderRepository OrderRepository { get; }
         Task<int> CompleteAsync();
         }
     

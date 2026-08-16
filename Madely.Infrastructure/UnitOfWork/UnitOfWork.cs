@@ -20,6 +20,11 @@ namespace Madely.Infrastructure.UnitOfWork
         public IGenericRepository<Product> Products { get; }
         public IGenericRepository<AppUser> Users { get; }
         public ICartRepository CartRepository { get; }
+        public IGenericRepository<Order> Orders { get; }
+
+        public IGenericRepository<OrderItem> OrderItems { get; }
+
+        public IOrderRepository OrderRepository { get; }
 
         public UnitOfWork(Context context)
         {
@@ -37,6 +42,12 @@ namespace Madely.Infrastructure.UnitOfWork
 
             CartRepository = new CartRepository(context);
             CartItems = new GenericRepository<CartItem>(context);
+
+            Orders = new GenericRepository<Order>(context);
+
+            OrderItems = new GenericRepository<OrderItem>(context);
+
+            OrderRepository = new OrderRepository(context);
 
         }
 
