@@ -3,16 +3,96 @@
   "WorkspaceRootPath": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D8223423-C527-3AC5-2129-DAD71A4B142F}|Madely.API\\Madely.API.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8223423-C527-3AC5-2129-DAD71A4B142F}|Madely.API\\Madely.API.csproj|solutionrelative:madely.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D8223423-C527-3AC5-2129-DAD71A4B142F}|Madely.API\\Madely.API.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.api\\controllers\\storescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8223423-C527-3AC5-2129-DAD71A4B142F}|Madely.API\\Madely.API.csproj|solutionrelative:madely.api\\controllers\\storescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D8223423-C527-3AC5-2129-DAD71A4B142F}|Madely.API\\Madely.API.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D8223423-C527-3AC5-2129-DAD71A4B142F}|Madely.API\\Madely.API.csproj|solutionrelative:madely.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\validators\\category\\updatecategorydtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\validators\\category\\updatecategorydtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\validators\\category\\createcategorydtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\validators\\category\\createcategorydtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\validators\\store\\updatestoredtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\validators\\store\\updatestoredtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\validators\\store\\createstoredtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\validators\\store\\createstoredtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\validators\\cart\\updatecartitemdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\validators\\cart\\updatecartitemdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\validators\\cart\\addtocartdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\validators\\cart\\addtocartdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\validators\\products\\updateproductdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\validators\\products\\updateproductdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\validators\\products\\createproductdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\validators\\products\\createproductdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\validators\\auth\\logindtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\validators\\auth\\logindtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\validators\\auth\\registerdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\validators\\auth\\registerdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8223423-C527-3AC5-2129-DAD71A4B142F}|Madely.API\\Madely.API.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8223423-C527-3AC5-2129-DAD71A4B142F}|Madely.API\\Madely.API.csproj|solutionrelative:madely.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\services\\storeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\services\\storeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\interfaces\\services\\istoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\interfaces\\services\\istoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\interfaces\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\interfaces\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8223423-C527-3AC5-2129-DAD71A4B142F}|Madely.API\\Madely.API.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.api\\middleware\\globalexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8223423-C527-3AC5-2129-DAD71A4B142F}|Madely.API\\Madely.API.csproj|solutionrelative:madely.api\\middleware\\globalexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8223423-C527-3AC5-2129-DAD71A4B142F}|Madely.API\\Madely.API.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8223423-C527-3AC5-2129-DAD71A4B142F}|Madely.API\\Madely.API.csproj|solutionrelative:madely.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\interfaces\\services\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -47,10 +127,6 @@
       "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\dtos\\order\\orderresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\Migrations\\20260816074933_AddOrders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Madely.Infrastructure\\Migrations\\20260816074933_AddOrders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{F2A6DEB9-4835-51BB-0A4B-F561EBA6AB28}|Madely.Infrastructure\\Madely.Infrastructure.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.infrastructure\\persistence\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F2A6DEB9-4835-51BB-0A4B-F561EBA6AB28}|Madely.Infrastructure\\Madely.Infrastructure.csproj|solutionrelative:madely.infrastructure\\persistence\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -79,16 +155,8 @@
       "RelativeMoniker": "D:0:0:{A57827DF-3181-48F5-114F-FAB614030F92}|Madely.Domain\\Madely.Domain.csproj|solutionrelative:madely.domain\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D8223423-C527-3AC5-2129-DAD71A4B142F}|Madely.API\\Madely.API.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.api\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D8223423-C527-3AC5-2129-DAD71A4B142F}|Madely.API\\Madely.API.csproj|solutionrelative:madely.api\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F2A6DEB9-4835-51BB-0A4B-F561EBA6AB28}|Madely.Infrastructure\\Madely.Infrastructure.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.infrastructure\\repositories\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -117,10 +185,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\dtos\\cart\\addtocartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\dtos\\cart\\addtocartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8223423-C527-3AC5-2129-DAD71A4B142F}|Madely.API\\Madely.API.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8223423-C527-3AC5-2129-DAD71A4B142F}|Madely.API\\Madely.API.csproj|solutionrelative:madely.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F2A6DEB9-4835-51BB-0A4B-F561EBA6AB28}|Madely.Infrastructure\\Madely.Infrastructure.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.infrastructure\\configurations\\cartconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -155,14 +219,6 @@
       "RelativeMoniker": "D:0:0:{A57827DF-3181-48F5-114F-FAB614030F92}|Madely.Domain\\Madely.Domain.csproj|solutionrelative:madely.domain\\madely.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\interfaces\\services\\istoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\interfaces\\services\\istoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\interfaces\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\interfaces\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\interfaces\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\interfaces\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -171,16 +227,8 @@
       "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\interfaces\\repositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8223423-C527-3AC5-2129-DAD71A4B142F}|Madely.API\\Madely.API.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.api\\controllers\\storescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8223423-C527-3AC5-2129-DAD71A4B142F}|Madely.API\\Madely.API.csproj|solutionrelative:madely.api\\controllers\\storescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D8223423-C527-3AC5-2129-DAD71A4B142F}|Madely.API\\Madely.API.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D8223423-C527-3AC5-2129-DAD71A4B142F}|Madely.API\\Madely.API.csproj|solutionrelative:madely.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\services\\storeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\services\\storeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\dtos\\store\\createstoredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -200,10 +248,6 @@
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\10.0.400\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|solutionrelative:madely.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9533EADA-8A1D-98AB-C9D2-F1660C2EF7CF}|Madely.Application\\Madely.Application.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.application\\interfaces\\identity\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -244,6 +288,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{F2A6DEB9-4835-51BB-0A4B-F561EBA6AB28}|Madely.Infrastructure\\Madely.Infrastructure.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.infrastructure\\migrations\\20260815113711_addcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F2A6DEB9-4835-51BB-0A4B-F561EBA6AB28}|Madely.Infrastructure\\Madely.Infrastructure.csproj|solutionrelative:madely.infrastructure\\migrations\\20260815113711_addcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2A6DEB9-4835-51BB-0A4B-F561EBA6AB28}|Madely.Infrastructure\\Madely.Infrastructure.csproj|c:\\users\\elmohandes\\source\\repos\\madely\\madely.infrastructure\\migrations\\20260816074933_addorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2A6DEB9-4835-51BB-0A4B-F561EBA6AB28}|Madely.Infrastructure\\Madely.Infrastructure.csproj|solutionrelative:madely.infrastructure\\migrations\\20260816074933_addorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -253,7 +301,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Bookmark",
@@ -289,68 +337,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "OrdersController.cs",
-              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.API\\Controllers\\OrdersController.cs",
-              "RelativeDocumentMoniker": "Madely.API\\Controllers\\OrdersController.cs",
-              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.API\\Controllers\\OrdersController.cs*",
-              "RelativeToolTip": "Madely.API\\Controllers\\OrdersController.cs*",
-              "ViewState": "AgIAACUAAAAAAAAAAAAQwDAAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-16T08:13:35.13Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "OrderService.cs",
-              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\OrderService.cs",
-              "RelativeDocumentMoniker": "Madely.Application\\Services\\OrderService.cs",
-              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\OrderService.cs*",
-              "RelativeToolTip": "Madely.Application\\Services\\OrderService.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAALQAAAABAAAAAAAAAA==",
+              "Title": "UpdateCategoryDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Validators\\Category\\UpdateCategoryDtoValidator.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\Validators\\Category\\UpdateCategoryDtoValidator.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Validators\\Category\\UpdateCategoryDtoValidator.cs",
+              "RelativeToolTip": "Madely.Application\\Validators\\Category\\UpdateCategoryDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-16T08:10:44.563Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "IOrderService.cs",
-              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Services\\IOrderService.cs",
-              "RelativeDocumentMoniker": "Madely.Application\\Interfaces\\Services\\IOrderService.cs",
-              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Services\\IOrderService.cs*",
-              "RelativeToolTip": "Madely.Application\\Interfaces\\Services\\IOrderService.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-16T08:09:47.97Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "OrderRepository.cs",
-              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\Repositories\\OrderRepository.cs",
-              "RelativeDocumentMoniker": "Madely.Infrastructure\\Repositories\\OrderRepository.cs",
-              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\Repositories\\OrderRepository.cs*",
-              "RelativeToolTip": "Madely.Infrastructure\\Repositories\\OrderRepository.cs*",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-16T08:05:21.627Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "IUnitOfWork.cs",
-              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Repositories\\IUnitOfWork.cs",
-              "RelativeDocumentMoniker": "Madely.Application\\Interfaces\\Repositories\\IUnitOfWork.cs",
-              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Repositories\\IUnitOfWork.cs*",
-              "RelativeToolTip": "Madely.Application\\Interfaces\\Repositories\\IUnitOfWork.cs*",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAcwBoAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-28T23:32:40.781Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-16T14:19:25.532Z"
             },
             {
               "$type": "Document",
@@ -358,81 +353,364 @@
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.API\\Program.cs",
               "RelativeDocumentMoniker": "Madely.API\\Program.cs",
-              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.API\\Program.cs*",
-              "RelativeToolTip": "Madely.API\\Program.cs*",
-              "ViewState": "AgIAAEYAAAAAAAAAAAAAAFAAAABMAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.API\\Program.cs",
+              "RelativeToolTip": "Madely.API\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAmwBgAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-29T00:06:03.34Z",
+              "WhenOpened": "2026-06-29T00:06:03.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StoresController.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.API\\Controllers\\StoresController.cs",
+              "RelativeDocumentMoniker": "Madely.API\\Controllers\\StoresController.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.API\\Controllers\\StoresController.cs",
+              "RelativeToolTip": "Madely.API\\Controllers\\StoresController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAQwEkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T23:42:57.065Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "IOrderRepository.cs",
-              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Repositories\\IOrderRepository.cs",
-              "RelativeDocumentMoniker": "Madely.Application\\Interfaces\\Repositories\\IOrderRepository.cs",
-              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Repositories\\IOrderRepository.cs*",
-              "RelativeToolTip": "Madely.Application\\Interfaces\\Repositories\\IOrderRepository.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "CreateCategoryDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Validators\\Category\\CreateCategoryDtoValidator.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\Validators\\Category\\CreateCategoryDtoValidator.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Validators\\Category\\CreateCategoryDtoValidator.cs",
+              "RelativeToolTip": "Madely.Application\\Validators\\Category\\CreateCategoryDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-16T08:04:07.549Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-16T14:02:58.325Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "UnitOfWork.cs",
-              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\UnitOfWork\\UnitOfWork.cs",
-              "RelativeDocumentMoniker": "Madely.Infrastructure\\UnitOfWork\\UnitOfWork.cs",
-              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\UnitOfWork\\UnitOfWork.cs*",
-              "RelativeToolTip": "Madely.Infrastructure\\UnitOfWork\\UnitOfWork.cs*",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAAADEAAAA7AAAAAAAAAA==",
+              "Title": "UpdateStoreDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Validators\\Store\\UpdateStoreDtoValidator.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\Validators\\Store\\UpdateStoreDtoValidator.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Validators\\Store\\UpdateStoreDtoValidator.cs",
+              "RelativeToolTip": "Madely.Application\\Validators\\Store\\UpdateStoreDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-15T12:43:57.928Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-16T14:02:24.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateStoreDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Validators\\Store\\CreateStoreDtoValidator.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\Validators\\Store\\CreateStoreDtoValidator.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Validators\\Store\\CreateStoreDtoValidator.cs",
+              "RelativeToolTip": "Madely.Application\\Validators\\Store\\CreateStoreDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T14:01:50.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdateCartItemDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Validators\\Cart\\UpdateCartItemDtoValidator.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\Validators\\Cart\\UpdateCartItemDtoValidator.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Validators\\Cart\\UpdateCartItemDtoValidator.cs",
+              "RelativeToolTip": "Madely.Application\\Validators\\Cart\\UpdateCartItemDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T14:00:58.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddToCartDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Validators\\Cart\\AddToCartDtoValidator.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\Validators\\Cart\\AddToCartDtoValidator.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Validators\\Cart\\AddToCartDtoValidator.cs",
+              "RelativeToolTip": "Madely.Application\\Validators\\Cart\\AddToCartDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T14:00:06.055Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "UpdateOrderStatusDto.cs",
-              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\DTOs\\Order\\UpdateOrderStatusDto.cs",
-              "RelativeDocumentMoniker": "Madely.Application\\DTOs\\Order\\UpdateOrderStatusDto.cs",
-              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\DTOs\\Order\\UpdateOrderStatusDto.cs*",
-              "RelativeToolTip": "Madely.Application\\DTOs\\Order\\UpdateOrderStatusDto.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Title": "UpdateProductDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Validators\\Products\\UpdateProductDtoValidator.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\Validators\\Products\\UpdateProductDtoValidator.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Validators\\Products\\UpdateProductDtoValidator.cs",
+              "RelativeToolTip": "Madely.Application\\Validators\\Products\\UpdateProductDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-16T07:57:41.331Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-16T13:59:10.811Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "OrderItemResponseDto.cs",
-              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\DTOs\\Order\\OrderItemResponseDto.cs",
-              "RelativeDocumentMoniker": "Madely.Application\\DTOs\\Order\\OrderItemResponseDto.cs",
-              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\DTOs\\Order\\OrderItemResponseDto.cs*",
-              "RelativeToolTip": "Madely.Application\\DTOs\\Order\\OrderItemResponseDto.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Title": "CreateProductDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Validators\\Products\\CreateProductDtoValidator.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\Validators\\Products\\CreateProductDtoValidator.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Validators\\Products\\CreateProductDtoValidator.cs",
+              "RelativeToolTip": "Madely.Application\\Validators\\Products\\CreateProductDtoValidator.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBgAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-16T07:56:39.908Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-16T13:58:25.64Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "OrderResponseDto.cs",
-              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\DTOs\\Order\\OrderResponseDto.cs",
-              "RelativeDocumentMoniker": "Madely.Application\\DTOs\\Order\\OrderResponseDto.cs",
-              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\DTOs\\Order\\OrderResponseDto.cs*",
-              "RelativeToolTip": "Madely.Application\\DTOs\\Order\\OrderResponseDto.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Title": "LoginDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Validators\\Auth\\LoginDtoValidator.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\Validators\\Auth\\LoginDtoValidator.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Validators\\Auth\\LoginDtoValidator.cs",
+              "RelativeToolTip": "Madely.Application\\Validators\\Auth\\LoginDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-16T07:51:31.038Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-16T13:55:36.766Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
+              "Title": "RegisterDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Validators\\Auth\\RegisterDtoValidator.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\Validators\\Auth\\RegisterDtoValidator.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Validators\\Auth\\RegisterDtoValidator.cs",
+              "RelativeToolTip": "Madely.Application\\Validators\\Auth\\RegisterDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T13:54:18.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "StoreService.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\StoreService.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\Services\\StoreService.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\StoreService.cs",
+              "RelativeToolTip": "Madely.Application\\Services\\StoreService.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAADoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-15T07:05:36.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IStoreService.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Services\\IStoreService.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\Interfaces\\Services\\IStoreService.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Services\\IStoreService.cs",
+              "RelativeToolTip": "Madely.Application\\Interfaces\\Services\\IStoreService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-15T07:05:19.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\ProductService.cs",
+              "RelativeToolTip": "Madely.Application\\Services\\ProductService.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAQwLgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-15T08:35:30.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.API\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Madely.API\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.API\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Madely.API\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAqwDAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-15T08:20:38.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\OrderService.cs",
+              "RelativeToolTip": "Madely.Application\\Services\\OrderService.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAQwL8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T08:10:44.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\CartService.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\Services\\CartService.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\CartService.cs",
+              "RelativeToolTip": "Madely.Application\\Services\\CartService.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAxwN4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-15T12:53:17.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\Interfaces\\Services\\IProductService.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Services\\IProductService.cs",
+              "RelativeToolTip": "Madely.Application\\Interfaces\\Services\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-15T08:29:01.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Madely.Application\\Services\\CategoryService.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAQwFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T12:51:37.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "Madely.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAQwFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-14T17:36:45.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Services\\IOrderService.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\Interfaces\\Services\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Services\\IOrderService.cs",
+              "RelativeToolTip": "Madely.Application\\Interfaces\\Services\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T08:09:47.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Repositories\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\Interfaces\\Repositories\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Repositories\\IUnitOfWork.cs",
+              "RelativeToolTip": "Madely.Application\\Interfaces\\Repositories\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAcwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T23:32:40.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GlobalExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.API\\Middleware\\GlobalExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "Madely.API\\Middleware\\GlobalExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.API\\Middleware\\GlobalExceptionMiddleware.cs",
+              "RelativeToolTip": "Madely.API\\Middleware\\GlobalExceptionMiddleware.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAQwEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T12:33:33.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.API\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Madely.API\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.API\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Madely.API\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwDAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T08:13:35.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\Repositories\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "Madely.Infrastructure\\Repositories\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\Repositories\\OrderRepository.cs",
+              "RelativeToolTip": "Madely.Infrastructure\\Repositories\\OrderRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T08:05:21.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Repositories\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\Interfaces\\Repositories\\IOrderRepository.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Repositories\\IOrderRepository.cs",
+              "RelativeToolTip": "Madely.Application\\Interfaces\\Repositories\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T08:04:07.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Madely.Infrastructure\\UnitOfWork\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeToolTip": "Madely.Infrastructure\\UnitOfWork\\UnitOfWork.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADEAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-15T12:43:57.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UpdateOrderStatusDto.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\DTOs\\Order\\UpdateOrderStatusDto.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\DTOs\\Order\\UpdateOrderStatusDto.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\DTOs\\Order\\UpdateOrderStatusDto.cs",
+              "RelativeToolTip": "Madely.Application\\DTOs\\Order\\UpdateOrderStatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T07:57:41.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "OrderItemResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\DTOs\\Order\\OrderItemResponseDto.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\DTOs\\Order\\OrderItemResponseDto.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\DTOs\\Order\\OrderItemResponseDto.cs",
+              "RelativeToolTip": "Madely.Application\\DTOs\\Order\\OrderItemResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T07:56:39.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "OrderResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\DTOs\\Order\\OrderResponseDto.cs",
+              "RelativeDocumentMoniker": "Madely.Application\\DTOs\\Order\\OrderResponseDto.cs",
+              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\DTOs\\Order\\OrderResponseDto.cs",
+              "RelativeToolTip": "Madely.Application\\DTOs\\Order\\OrderResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T07:51:31.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
               "Title": "20260816074933_AddOrders.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\Migrations\\20260816074933_AddOrders.cs",
               "RelativeDocumentMoniker": "Madely.Infrastructure\\Migrations\\20260816074933_AddOrders.cs",
@@ -440,12 +718,11 @@
               "RelativeToolTip": "Madely.Infrastructure\\Migrations\\20260816074933_AddOrders.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-16T07:49:33.726Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-16T07:49:33.726Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 32,
               "Title": "OrderItemConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\Configurations\\OrderItemConfiguration.cs",
               "RelativeDocumentMoniker": "Madely.Infrastructure\\Configurations\\OrderItemConfiguration.cs",
@@ -453,12 +730,11 @@
               "RelativeToolTip": "Madely.Infrastructure\\Configurations\\OrderItemConfiguration.cs",
               "ViewState": "AgIAAAsAAAAAAAAAAAAAAA4AAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-16T07:46:42.418Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-16T07:46:42.418Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 31,
               "Title": "Context.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\Persistence\\Context.cs",
               "RelativeDocumentMoniker": "Madely.Infrastructure\\Persistence\\Context.cs",
@@ -466,16 +742,11 @@
               "RelativeToolTip": "Madely.Infrastructure\\Persistence\\Context.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-28T23:48:58.383Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+              "WhenOpened": "2026-06-28T23:48:58.383Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 33,
               "Title": "OrderConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\Configurations\\OrderConfiguration.cs",
               "RelativeDocumentMoniker": "Madely.Infrastructure\\Configurations\\OrderConfiguration.cs",
@@ -483,12 +754,11 @@
               "RelativeToolTip": "Madely.Infrastructure\\Configurations\\OrderConfiguration.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-16T07:45:50.699Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-16T07:45:50.699Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 35,
               "Title": "OrderItem.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Domain\\Entities\\OrderItem.cs",
               "RelativeDocumentMoniker": "Madely.Domain\\Entities\\OrderItem.cs",
@@ -496,12 +766,11 @@
               "RelativeToolTip": "Madely.Domain\\Entities\\OrderItem.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-16T07:44:07.092Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-16T07:44:07.092Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 36,
               "Title": "Order.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Domain\\Entities\\Order.cs",
               "RelativeDocumentMoniker": "Madely.Domain\\Entities\\Order.cs",
@@ -509,12 +778,11 @@
               "RelativeToolTip": "Madely.Domain\\Entities\\Order.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-16T07:43:13.627Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-16T07:43:13.627Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 37,
               "Title": "OrderStatus.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Domain\\Enums\\OrderStatus.cs",
               "RelativeDocumentMoniker": "Madely.Domain\\Enums\\OrderStatus.cs",
@@ -522,12 +790,11 @@
               "RelativeToolTip": "Madely.Domain\\Enums\\OrderStatus.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-16T07:41:39.304Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-16T07:41:39.304Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 38,
               "Title": "CartController.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.API\\Controllers\\CartController.cs",
               "RelativeDocumentMoniker": "Madely.API\\Controllers\\CartController.cs",
@@ -539,20 +806,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "ProductService.cs",
-              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\ProductService.cs",
-              "RelativeDocumentMoniker": "Madely.Application\\Services\\ProductService.cs",
-              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\ProductService.cs",
-              "RelativeToolTip": "Madely.Application\\Services\\ProductService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-15T08:35:30.346Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 34,
               "Title": "AppUser.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Domain\\Entities\\AppUser.cs",
               "RelativeDocumentMoniker": "Madely.Domain\\Entities\\AppUser.cs",
@@ -560,12 +814,11 @@
               "RelativeToolTip": "Madely.Domain\\Entities\\AppUser.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-29T00:03:33.117Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-29T00:03:33.117Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 39,
               "Title": "CartRepository.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\Repositories\\CartRepository.cs",
               "RelativeDocumentMoniker": "Madely.Infrastructure\\Repositories\\CartRepository.cs",
@@ -577,7 +830,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 40,
               "Title": "ICartRepository.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Repositories\\ICartRepository.cs",
               "RelativeDocumentMoniker": "Madely.Application\\Interfaces\\Repositories\\ICartRepository.cs",
@@ -589,19 +842,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "CartService.cs",
-              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\CartService.cs",
-              "RelativeDocumentMoniker": "Madely.Application\\Services\\CartService.cs",
-              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\CartService.cs",
-              "RelativeToolTip": "Madely.Application\\Services\\CartService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-15T12:53:17.274Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 42,
               "Title": "ICartService.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Services\\ICartService.cs",
               "RelativeDocumentMoniker": "Madely.Application\\Interfaces\\Services\\ICartService.cs",
@@ -613,7 +854,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 43,
               "Title": "CartResponseDto.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\DTOs\\Cart\\CartResponseDto.cs",
               "RelativeDocumentMoniker": "Madely.Application\\DTOs\\Cart\\CartResponseDto.cs",
@@ -625,7 +866,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 41,
               "Title": "GenericRepository.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\Repositories\\GenericRepository.cs",
               "RelativeDocumentMoniker": "Madely.Infrastructure\\Repositories\\GenericRepository.cs",
@@ -637,7 +878,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 44,
               "Title": "UpdateCartItemDto.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\DTOs\\Cart\\UpdateCartItemDto.cs",
               "RelativeDocumentMoniker": "Madely.Application\\DTOs\\Cart\\UpdateCartItemDto.cs",
@@ -649,7 +890,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 45,
               "Title": "AddToCartDto.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\DTOs\\Cart\\AddToCartDto.cs",
               "RelativeDocumentMoniker": "Madely.Application\\DTOs\\Cart\\AddToCartDto.cs",
@@ -661,7 +902,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 71,
               "Title": "20260815113711_AddCart.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\Migrations\\20260815113711_AddCart.cs",
               "RelativeDocumentMoniker": "Madely.Infrastructure\\Migrations\\20260815113711_AddCart.cs",
@@ -673,19 +914,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "ProductsController.cs",
-              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.API\\Controllers\\ProductsController.cs",
-              "RelativeDocumentMoniker": "Madely.API\\Controllers\\ProductsController.cs",
-              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.API\\Controllers\\ProductsController.cs",
-              "RelativeToolTip": "Madely.API\\Controllers\\ProductsController.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAAqwEAAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-15T08:20:38.273Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 46,
               "Title": "CartConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\Configurations\\CartConfiguration.cs",
               "RelativeDocumentMoniker": "Madely.Infrastructure\\Configurations\\CartConfiguration.cs",
@@ -697,7 +926,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 47,
               "Title": "CartItem.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Domain\\Entities\\CartItem.cs",
               "RelativeDocumentMoniker": "Madely.Domain\\Entities\\CartItem.cs",
@@ -709,7 +938,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 48,
               "Title": "Cart.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Domain\\Entities\\Cart.cs",
               "RelativeDocumentMoniker": "Madely.Domain\\Entities\\Cart.cs",
@@ -721,7 +950,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 49,
               "Title": "CartItemConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\Configurations\\CartItemConfiguration.cs",
               "RelativeDocumentMoniker": "Madely.Infrastructure\\Configurations\\CartItemConfiguration.cs",
@@ -733,7 +962,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 50,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.API\\appsettings.json",
               "RelativeDocumentMoniker": "Madely.API\\appsettings.json",
@@ -745,7 +974,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 51,
               "Title": "CreateProductDto.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\DTOs\\Products\\CreateProductDto.cs",
               "RelativeDocumentMoniker": "Madely.Application\\DTOs\\Products\\CreateProductDto.cs",
@@ -757,7 +986,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 52,
               "Title": "ProductResponseDto.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\DTOs\\Products\\ProductResponseDto.cs",
               "RelativeDocumentMoniker": "Madely.Application\\DTOs\\Products\\ProductResponseDto.cs",
@@ -769,7 +998,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 53,
               "Title": "Madely.Domain.csproj",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Domain\\Madely.Domain.csproj",
               "RelativeDocumentMoniker": "Madely.Domain\\Madely.Domain.csproj",
@@ -781,31 +1010,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "IStoreService.cs",
-              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Services\\IStoreService.cs",
-              "RelativeDocumentMoniker": "Madely.Application\\Interfaces\\Services\\IStoreService.cs",
-              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Services\\IStoreService.cs",
-              "RelativeToolTip": "Madely.Application\\Interfaces\\Services\\IStoreService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA7AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-15T07:05:19.593Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
-              "Title": "IProductService.cs",
-              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Services\\IProductService.cs",
-              "RelativeDocumentMoniker": "Madely.Application\\Interfaces\\Services\\IProductService.cs",
-              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Services\\IProductService.cs",
-              "RelativeToolTip": "Madely.Application\\Interfaces\\Services\\IProductService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-15T08:29:01.007Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 54,
               "Title": "IAuthService.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Services\\IAuthService.cs",
               "RelativeDocumentMoniker": "Madely.Application\\Interfaces\\Services\\IAuthService.cs",
@@ -817,7 +1022,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 55,
               "Title": "IGenericRepository.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Repositories\\IGenericRepository.cs",
               "RelativeDocumentMoniker": "Madely.Application\\Interfaces\\Repositories\\IGenericRepository.cs",
@@ -829,19 +1034,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
-              "Title": "StoresController.cs",
-              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.API\\Controllers\\StoresController.cs",
-              "RelativeDocumentMoniker": "Madely.API\\Controllers\\StoresController.cs",
-              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.API\\Controllers\\StoresController.cs",
-              "RelativeToolTip": "Madely.API\\Controllers\\StoresController.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAqwCAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-28T23:42:57.065Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 56,
               "Title": "AuthController.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.API\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "Madely.API\\Controllers\\AuthController.cs",
@@ -853,19 +1046,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
-              "Title": "StoreService.cs",
-              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\StoreService.cs",
-              "RelativeDocumentMoniker": "Madely.Application\\Services\\StoreService.cs",
-              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\StoreService.cs",
-              "RelativeToolTip": "Madely.Application\\Services\\StoreService.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-15T07:05:36.002Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 58,
               "Title": "ClaimsPrincipalExtensions.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.API\\Extensions\\ClaimsPrincipalExtensions.cs",
               "RelativeDocumentMoniker": "Madely.API\\Extensions\\ClaimsPrincipalExtensions.cs",
@@ -877,7 +1058,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 57,
               "Title": "CreateStoreDto.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\DTOs\\Store\\CreateStoreDto.cs",
               "RelativeDocumentMoniker": "Madely.Application\\DTOs\\Store\\CreateStoreDto.cs",
@@ -889,7 +1070,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 61,
               "Title": "Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
               "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\10.0.400\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\10.0.400\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
@@ -901,7 +1082,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 59,
               "Title": "JwtService.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\Identity\\JwtService.cs",
               "RelativeDocumentMoniker": "Madely.Infrastructure\\Identity\\JwtService.cs",
@@ -913,7 +1094,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 60,
               "Title": "IIdentityService.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Identity\\IIdentityService.cs",
               "RelativeDocumentMoniker": "Madely.Application\\Interfaces\\Identity\\IIdentityService.cs",
@@ -925,7 +1106,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 62,
               "Title": "IJwtService.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Interfaces\\Identity\\IJwtService.cs",
               "RelativeDocumentMoniker": "Madely.Application\\Interfaces\\Identity\\IJwtService.cs",
@@ -937,19 +1118,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
-              "Title": "AuthService.cs",
-              "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\AuthService.cs",
-              "RelativeDocumentMoniker": "Madely.Application\\Services\\AuthService.cs",
-              "ToolTip": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Services\\AuthService.cs",
-              "RelativeToolTip": "Madely.Application\\Services\\AuthService.cs",
-              "ViewState": "AgIAAC8AAAAAAAAAAAAQwE8AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-14T17:36:45.728Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 64,
               "Title": "IdentitySeeder.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\Identity\\IdentitySeeder.cs",
               "RelativeDocumentMoniker": "Madely.Infrastructure\\Identity\\IdentitySeeder.cs",
@@ -961,7 +1130,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 65,
               "Title": "AuthResponseDto.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\DTOs\\Auth\\AuthResponseDto.cs",
               "RelativeDocumentMoniker": "Madely.Application\\DTOs\\Auth\\AuthResponseDto.cs",
@@ -973,7 +1142,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 63,
               "Title": "IdentityService.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\Identity\\IdentityService.cs",
               "RelativeDocumentMoniker": "Madely.Infrastructure\\Identity\\IdentityService.cs",
@@ -985,7 +1154,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 66,
               "Title": "LoginDto.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\DTOs\\Auth\\LoginDto.cs",
               "RelativeDocumentMoniker": "Madely.Application\\DTOs\\Auth\\LoginDto.cs",
@@ -997,7 +1166,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 67,
               "Title": "RegisterDto.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\DTOs\\Auth\\RegisterDto.cs",
               "RelativeDocumentMoniker": "Madely.Application\\DTOs\\Auth\\RegisterDto.cs",
@@ -1009,7 +1178,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 69,
               "Title": "StoreConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\Configurations\\StoreConfiguration.cs",
               "RelativeDocumentMoniker": "Madely.Infrastructure\\Configurations\\StoreConfiguration.cs",
@@ -1021,7 +1190,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 68,
               "Title": "20260629001336_AddIdentity.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\Migrations\\20260629001336_AddIdentity.cs",
               "RelativeDocumentMoniker": "Madely.Infrastructure\\Migrations\\20260629001336_AddIdentity.cs",
@@ -1032,7 +1201,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 70,
               "Title": "UserRole.cs",
               "DocumentMoniker": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Domain\\Enums\\UserRole.cs",
               "RelativeDocumentMoniker": "Madely.Domain\\Enums\\UserRole.cs",
@@ -1044,15 +1213,15 @@
             },
             {
               "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
             },
             {
               "$type": "Bookmark",
               "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             }
           ]
         }

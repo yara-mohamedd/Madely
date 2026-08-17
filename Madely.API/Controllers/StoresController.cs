@@ -2,12 +2,10 @@
 using Madely.Application.DTOs.Store;
 using Madely.Application.Interfaces.Services;
 using Microsoft.AspNetCore.Authorization;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
 namespace Madely.API.Controllers
 {
-    [Authorize]
     [ApiController]
     [Route("api/[controller]")]
     public class StoresController : ControllerBase
@@ -19,18 +17,26 @@ namespace Madely.API.Controllers
             _service = service;
         }
 
+        // Public
         [HttpGet]
         public async Task<IActionResult> GetAll()
         {
             return Ok(await _service.GetAllAsync());
         }
 
+        // Public
         [HttpGet("{id}")]
         public async Task<IActionResult> GetById(int id)
         {
-            return Ok( await _service.GetByIdAsync(id));
+            var store = await _service.GetByIdAsync(id);
+
+            if (store == null)
+                return NotFound();
+
+            return Ok(store);
         }
 
+        // Seller only
         [Authorize(Roles = "Seller")]
         [HttpPost]
         public async Task<IActionResult> Create(CreateStoreDto dto)
@@ -45,24 +51,35 @@ namespace Madely.API.Controllers
             });
         }
 
+        // Seller only
+        [Authorize(Roles = "Seller")]
         [HttpPut("{id}")]
         public async Task<IActionResult> Update(
-           int id,
-           UpdateStoreDto dto)
+            int id,
+            UpdateStoreDto dto)
         {
-            await _service.updateAsync(id, dto);
+            var sellerId = User.GetUserId();
+
+            await _service.UpdateStoreAsync(
+                dto,
+                id,
+                sellerId);
 
             return NoContent();
         }
 
+        // Seller only
+        [Authorize(Roles = "Seller")]
         [HttpDelete("{id}")]
         public async Task<IActionResult> Delete(int id)
         {
-            await _service.DeleteAsync(id);
+            var sellerId = User.GetUserId();
+
+            await _service.DeleteAsync(
+                id,
+                sellerId);
+
             return NoContent();
-
-
-
         }
     }
-    }
+}

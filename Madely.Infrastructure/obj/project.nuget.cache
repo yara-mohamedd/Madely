@@ -1,11 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "LeXZ4sgFjaQ=",
+  "dgSpecHash": "3HI9ooQ/akM=",
   "success": true,
   "projectFilePath": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Infrastructure\\Madely.Infrastructure.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\ELMOHANDES\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",
     "C:\\Users\\ELMOHANDES\\.nuget\\packages\\azure.identity\\1.14.2\\azure.identity.1.14.2.nupkg.sha512",
+    "C:\\Users\\ELMOHANDES\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",
     "C:\\Users\\ELMOHANDES\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\ELMOHANDES\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\10.0.11\\microsoft.aspnetcore.authentication.jwtbearer.10.0.11.nupkg.sha512",
     "C:\\Users\\ELMOHANDES\\.nuget\\packages\\microsoft.aspnetcore.cryptography.internal\\10.0.9\\microsoft.aspnetcore.cryptography.internal.10.0.9.nupkg.sha512",

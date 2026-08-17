@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "hUxahvmFWVs=",
+  "dgSpecHash": "NjOoTuLytO8=",
   "success": true,
   "projectFilePath": "C:\\Users\\ELMOHANDES\\source\\repos\\Madely\\Madely.Application\\Madely.Application.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\ELMOHANDES\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",
     "C:\\Users\\ELMOHANDES\\.nuget\\packages\\microsoft.extensions.apidescription.server\\10.0.0\\microsoft.extensions.apidescription.server.10.0.0.nupkg.sha512",
     "C:\\Users\\ELMOHANDES\\.nuget\\packages\\microsoft.openapi\\2.7.5\\microsoft.openapi.2.7.5.nupkg.sha512",
     "C:\\Users\\ELMOHANDES\\.nuget\\packages\\swashbuckle.aspnetcore\\10.2.2\\swashbuckle.aspnetcore.10.2.2.nupkg.sha512",

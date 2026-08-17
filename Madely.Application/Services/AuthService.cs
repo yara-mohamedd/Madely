@@ -34,39 +34,51 @@ namespace Madely.Application.Services
 
             if (!result.Success)
             {
-                throw new Exception(
+                throw new InvalidOperationException(
                     string.Join(", ", result.Errors));
             }
 
             var roleName = dto.Role.ToString();
 
-            var roleAdded = await _identityService.AddToRoleAsync(
-                user,
-                roleName);
+            var roleAdded =
+                await _identityService.AddToRoleAsync(
+                    user,
+                    roleName);
 
             if (!roleAdded)
             {
-                throw new Exception("Failed to assign user role.");
+                throw new InvalidOperationException(
+                    "Failed to assign user role.");
             }
         }
 
         public async Task<AuthResponseDto> LoginAsync(LoginDto dto)
         {
-            var user = await _identityService.FindByEmailAsync(dto.Email);
+            var user =
+                await _identityService.FindByEmailAsync(dto.Email);
 
             if (user == null)
-                throw new Exception("Invalid email or password.");
+            {
+                throw new InvalidOperationException(
+                    "Invalid email or password.");
+            }
 
-            var passwordValid = await _identityService.CheckPasswordAsync(
-                user,
-                dto.Password);
+            var passwordValid =
+                await _identityService.CheckPasswordAsync(
+                    user,
+                    dto.Password);
 
             if (!passwordValid)
-                throw new Exception("Invalid email or password.");
+            {
+                throw new InvalidOperationException(
+                    "Invalid email or password.");
+            }
 
-            var role = await _identityService.GetUserRoleAsync(user);
+            var role =
+                await _identityService.GetUserRoleAsync(user);
 
-            var token = await _jwtService.GenerateTokenAsync(user);
+            var token =
+                await _jwtService.GenerateTokenAsync(user);
 
             return new AuthResponseDto
             {

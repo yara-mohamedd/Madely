@@ -23,7 +23,10 @@ namespace Madely.Application.Services
                     .GetCartWithItemsAsync(customerId);
 
             if (cart == null || !cart.Items.Any())
-                throw new Exception("Cart is empty.");
+            {
+                throw new InvalidOperationException(
+                    "Cart is empty.");
+            }
 
             decimal totalAmount = 0;
 
@@ -39,11 +42,14 @@ namespace Madely.Application.Services
                 var product = cartItem.Product;
 
                 if (product == null)
-                    throw new Exception("Product not found.");
+                {
+                    throw new KeyNotFoundException(
+                        "Product not found.");
+                }
 
                 if (product.StockQuantity < cartItem.Quantity)
                 {
-                    throw new Exception(
+                    throw new InvalidOperationException(
                         $"Not enough stock for product: {product.Name}");
                 }
 
@@ -66,7 +72,8 @@ namespace Madely.Application.Services
 
             order.TotalAmount = totalAmount;
 
-            await _unitOfWork.OrderRepository.AddAsync(order);
+            await _unitOfWork.OrderRepository
+                .AddAsync(order);
 
             foreach (var cartItem in cart.Items)
             {
@@ -79,8 +86,8 @@ namespace Madely.Application.Services
             return MapToDto(order);
         }
 
-        public async Task<IEnumerable<OrderResponseDto>> GetMyOrdersAsync(
-            int customerId)
+        public async Task<IEnumerable<OrderResponseDto>>
+            GetMyOrdersAsync(int customerId)
         {
             var orders =
                 await _unitOfWork.OrderRepository
@@ -101,8 +108,10 @@ namespace Madely.Application.Services
                 return null;
 
             if (order.CustomerId != customerId)
+            {
                 throw new UnauthorizedAccessException(
                     "You are not allowed to view this order.");
+            }
 
             return MapToDto(order);
         }
@@ -116,15 +125,20 @@ namespace Madely.Application.Services
                     .GetByIdWithItemsAsync(orderId);
 
             if (order == null)
-                throw new Exception("Order not found.");
+            {
+                throw new KeyNotFoundException(
+                    "Order not found.");
+            }
 
             if (order.CustomerId != customerId)
+            {
                 throw new UnauthorizedAccessException(
                     "You are not allowed to cancel this order.");
+            }
 
             if (order.Status != OrderStatus.Pending)
             {
-                throw new Exception(
+                throw new InvalidOperationException(
                     "Only pending orders can be cancelled.");
             }
 
@@ -138,7 +152,8 @@ namespace Madely.Application.Services
                 {
                     product.StockQuantity += item.Quantity;
 
-                    _unitOfWork.Products.Update(product);
+                    _unitOfWork.Products
+                        .Update(product);
                 }
             }
 
@@ -163,14 +178,10 @@ namespace Madely.Application.Services
                     .Select(item => new OrderItemResponseDto
                     {
                         ProductId = item.ProductId,
-
                         ProductName =
                             item.Product?.Name ?? string.Empty,
-
                         UnitPrice = item.UnitPrice,
-
                         Quantity = item.Quantity,
-
                         TotalPrice =
                             item.UnitPrice * item.Quantity
                     })

@@ -56,19 +56,26 @@ namespace Madely.Application.Services
             AddToCartDto dto)
         {
             if (dto.Quantity <= 0)
-                throw new Exception(
+            {
+                throw new ArgumentException(
                     "Quantity must be greater than zero.");
+            }
 
             var product =
                 await _unitOfWork.Products
                     .GetByIdAsync(dto.ProductId);
 
             if (product == null)
-                throw new Exception("Product not found.");
+            {
+                throw new KeyNotFoundException(
+                    "Product not found.");
+            }
 
             if (product.StockQuantity < dto.Quantity)
-                throw new Exception(
+            {
+                throw new InvalidOperationException(
                     "Not enough stock available.");
+            }
 
             var cart =
                 await _unitOfWork.CartRepository
@@ -98,8 +105,10 @@ namespace Madely.Application.Services
                     existingItem.Quantity + dto.Quantity;
 
                 if (product.StockQuantity < newQuantity)
-                    throw new Exception(
+                {
+                    throw new InvalidOperationException(
                         "Not enough stock available.");
+                }
 
                 existingItem.Quantity = newQuantity;
 
@@ -128,15 +137,20 @@ namespace Madely.Application.Services
             UpdateCartItemDto dto)
         {
             if (dto.Quantity <= 0)
-                throw new Exception(
+            {
+                throw new ArgumentException(
                     "Quantity must be greater than zero.");
+            }
 
             var cart =
                 await _unitOfWork.CartRepository
                     .GetCartWithItemsAsync(customerId);
 
             if (cart == null)
-                throw new Exception("Cart not found.");
+            {
+                throw new KeyNotFoundException(
+                    "Cart not found.");
+            }
 
             var item =
                 await _unitOfWork.CartRepository
@@ -145,19 +159,26 @@ namespace Madely.Application.Services
                         productId);
 
             if (item == null)
-                throw new Exception(
+            {
+                throw new KeyNotFoundException(
                     "Product is not in the cart.");
+            }
 
             var product =
                 await _unitOfWork.Products
                     .GetByIdAsync(productId);
 
             if (product == null)
-                throw new Exception("Product not found.");
+            {
+                throw new KeyNotFoundException(
+                    "Product not found.");
+            }
 
             if (product.StockQuantity < dto.Quantity)
-                throw new Exception(
+            {
+                throw new InvalidOperationException(
                     "Not enough stock available.");
+            }
 
             item.Quantity = dto.Quantity;
 
@@ -176,7 +197,10 @@ namespace Madely.Application.Services
                     .GetCartWithItemsAsync(customerId);
 
             if (cart == null)
-                throw new Exception("Cart not found.");
+            {
+                throw new KeyNotFoundException(
+                    "Cart not found.");
+            }
 
             var item =
                 await _unitOfWork.CartRepository
@@ -185,8 +209,10 @@ namespace Madely.Application.Services
                         productId);
 
             if (item == null)
-                throw new Exception(
+            {
+                throw new KeyNotFoundException(
                     "Product is not in the cart.");
+            }
 
             _unitOfWork.CartRepository
                 .DeleteItem(item);

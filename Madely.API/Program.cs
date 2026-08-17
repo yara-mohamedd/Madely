@@ -1,7 +1,11 @@
+using FluentValidation;
+using FluentValidation.AspNetCore;
+using Madely.API.Middleware;
 using Madely.Application.Interfaces.Identity;
 using Madely.Application.Interfaces.Repositories;
 using Madely.Application.Interfaces.Services;
 using Madely.Application.Services;
+using Madely.Application.Validators.Auth;
 using Madely.Domain.Entities;
 using Madely.Infrastructure.Identity;
 using Madely.Infrastructure.Persistence;
@@ -26,6 +30,12 @@ namespace Madely.API
             // Controllers
             // =========================================
             builder.Services.AddControllers();
+
+            builder.Services
+    .AddFluentValidationAutoValidation();
+
+            builder.Services
+                .AddValidatorsFromAssemblyContaining<RegisterDtoValidator>();
 
             // =========================================
             // Database
@@ -139,7 +149,7 @@ namespace Madely.API
                         Type = SecuritySchemeType.Http,
                         Scheme = "bearer",
                         BearerFormat = "JWT",
-                        In = ParameterLocation.Header,
+                        In = ParameterLocation.Header, 
                         Description =
                             "Enter your JWT token like: Bearer {your token}"
                     });
@@ -165,6 +175,7 @@ namespace Madely.API
             // =========================================
             var app = builder.Build();
 
+            app.UseMiddleware<GlobalExceptionMiddleware>();
             // =========================================
             // Seed Roles
             // =========================================

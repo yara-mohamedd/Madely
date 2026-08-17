@@ -2,18 +2,14 @@
 using Madely.Application.Interfaces.Repositories;
 using Madely.Application.Interfaces.Services;
 using Madely.Domain.Entities;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace Madely.Application.Services
 {
-    public class CategoryService :ICategoryService
+    public class CategoryService : ICategoryService
     {
-
         private readonly IUnitOfWork _unitOfWork;
 
-        public CategoryService( IUnitOfWork unitOfWork)
+        public CategoryService(IUnitOfWork unitOfWork)
         {
             _unitOfWork = unitOfWork;
         }
@@ -22,61 +18,75 @@ namespace Madely.Application.Services
         {
             var category = new Category
             {
-                Name = dto.Name,
+                Name = dto.Name
             };
+
             await _unitOfWork.Categories.AddAsync(category);
 
             await _unitOfWork.CompleteAsync();
         }
 
-      
-
         public async Task<IEnumerable<CategoryResponseDto>> GetAllAsync()
         {
-           var categories = await _unitOfWork.Categories.GetAllAsync();
+            var categories =
+                await _unitOfWork.Categories.GetAllAsync();
 
             return categories.Select(c => new CategoryResponseDto
             {
-                Name = c.Name,
                 Id = c.Id,
+                Name = c.Name
             });
         }
 
         public async Task<CategoryResponseDto?> GetByIdAsync(int id)
         {
-              var categories = await _unitOfWork.Categories.GetByIdAsync(id);
+            var category =
+                await _unitOfWork.Categories.GetByIdAsync(id);
 
-            if (categories == null)
+            if (category == null)
                 return null;
+
             return new CategoryResponseDto
             {
-                Id = categories.Id,
-                Name = categories.Name,
+                Id = category.Id,
+                Name = category.Name
             };
         }
 
-        public async Task UpdateAsync(int id, UpdateCategoryDto dto)
+        public async Task UpdateAsync(
+            int id,
+            UpdateCategoryDto dto)
         {
-            var category = await _unitOfWork.Categories.GetByIdAsync(id);
-
-            if (category == null) throw new Exception("not found ");
-
-            category.Name = dto.Name;
-           _unitOfWork.Categories.Update(category);
-            await _unitOfWork.CompleteAsync();
-        }
-        public async Task DeleteAsync(int id)
-        {
-            var category = await _unitOfWork.Categories.GetByIdAsync(id);
+            var category =
+                await _unitOfWork.Categories.GetByIdAsync(id);
 
             if (category == null)
-                throw new Exception("Category not found");
+            {
+                throw new KeyNotFoundException(
+                    "Category not found.");
+            }
+
+            category.Name = dto.Name;
+
+            _unitOfWork.Categories.Update(category);
+
+            await _unitOfWork.CompleteAsync();
+        }
+
+        public async Task DeleteAsync(int id)
+        {
+            var category =
+                await _unitOfWork.Categories.GetByIdAsync(id);
+
+            if (category == null)
+            {
+                throw new KeyNotFoundException(
+                    "Category not found.");
+            }
 
             _unitOfWork.Categories.Delete(category);
 
             await _unitOfWork.CompleteAsync();
-
-
         }
     }
 }

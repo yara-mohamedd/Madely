@@ -1,8 +1,4 @@
-﻿using Madely.Application.DTOs.Category;
-using Madely.Application.DTOs.Store;
-using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using Madely.Application.DTOs.Store;
 
 namespace Madely.Application.Interfaces.Services
 {
@@ -10,13 +6,17 @@ namespace Madely.Application.Interfaces.Services
     {
         Task<IEnumerable<StoreResponseDto>> GetAllAsync();
 
-        Task<StoreResponseDto> GetByIdAsync(int id);
-
-        Task UpdateStoreAsync(UpdateStoreDto dto, int id);
+        Task<StoreResponseDto?> GetByIdAsync(int id);
 
         Task CreateAsync(CreateStoreDto dto, int sellerId);
 
-        Task DeleteAsync(int id);
-        Task updateAsync(int id, UpdateStoreDto dto);
+        Task UpdateStoreAsync(
+            UpdateStoreDto dto,
+            int id,
+            int sellerId);
+
+        Task DeleteAsync(
+            int id,
+            int sellerId);
     }
 }
