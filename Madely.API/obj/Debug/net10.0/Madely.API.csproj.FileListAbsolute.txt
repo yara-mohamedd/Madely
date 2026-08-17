@@ -167,7 +167,6 @@ C:\Users\ELMOHANDES\source\repos\Madely\Madely.API\bin\Debug\net10.0\Swashbuckle
 C:\Users\ELMOHANDES\source\repos\Madely\Madely.API\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
 C:\Users\ELMOHANDES\source\repos\Madely\Madely.API\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 C:\Users\ELMOHANDES\source\repos\Madely\Madely.API\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
-C:\Users\ELMOHANDES\source\repos\Madely\Madely.API\obj\Debug\net10.0\Madely.API.MvcApplicationPartsAssemblyInfo.cs
 C:\Users\ELMOHANDES\source\repos\Madely\Madely.API\obj\Debug\net10.0\Madely.API.sourcelink.json
 C:\Users\ELMOHANDES\source\repos\Madely\Madely.API\bin\Debug\net10.0\FluentValidation.dll
 C:\Users\ELMOHANDES\source\repos\Madely\Madely.API\bin\Debug\net10.0\FluentValidation.AspNetCore.dll

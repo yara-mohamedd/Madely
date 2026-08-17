@@ -1,205 +1,177 @@
-﻿using Madely.Application.DTOs.Products;
+﻿using Madely.Application.DTOs.Common;
+using Madely.Application.DTOs.Products;
 using Madely.Application.Interfaces.Repositories;
 using Madely.Application.Interfaces.Services;
 using Madely.Domain.Entities;
 
-namespace Madely.Application.Services
+namespace Madely.Application.Services;
+
+public class ProductService : IProductService
 {
-    public class ProductService : IProductService
+    private readonly IUnitOfWork _unitOfWork;
+
+    public ProductService(IUnitOfWork unitOfWork)
     {
-        private readonly IUnitOfWork _unitOfWork;
+        _unitOfWork = unitOfWork;
+    }
 
-        public ProductService(IUnitOfWork unitOfWork)
+    public async Task<PagedResult<ProductResponseDto>> GetAllAsync(
+        ProductQueryDto query)
+    {
+        var result =
+            await _unitOfWork.ProductRepository.GetPagedAsync(query);
+
+        return new PagedResult<ProductResponseDto>
         {
-            _unitOfWork = unitOfWork;
-        }
+            Items = result.Items
+                .Select(p => new ProductResponseDto
+                {
+                    Id = p.Id,
+                    Name = p.Name,
+                    Description = p.Description,
+                    Price = p.Price,
+                    StockQuantity = p.StockQuantity,
+                    ImageUrl = p.ImageUrl,
+                    CategoryId = p.CategoryId,
+                    StoreId = p.StoreId
+                })
+                .ToList(),
 
-        public async Task CreateProductAsync(
-            CreateProductDto dto,
-            int sellerId)
+            PageNumber = query.PageNumber,
+            PageSize = query.PageSize,
+            TotalCount = result.TotalCount
+        };
+    }
+
+    public async Task<ProductResponseDto?> GetByIdAsync(int id)
+    {
+        var product =
+            await _unitOfWork.ProductRepository.GetByIdAsync(id);
+
+        if (product == null)
+            return null;
+
+        return new ProductResponseDto
         {
-            var category =
-                await _unitOfWork.Categories
-                    .GetByIdAsync(dto.CategoryId);
+            Id = product.Id,
+            Name = product.Name,
+            Description = product.Description,
+            Price = product.Price,
+            StockQuantity = product.StockQuantity,
+            ImageUrl = product.ImageUrl,
+            CategoryId = product.CategoryId,
+            StoreId = product.StoreId
+        };
+    }
 
-            if (category == null)
-            {
-                throw new KeyNotFoundException(
-                    "Category not found.");
-            }
+    public async Task CreateProductAsync(
+        CreateProductDto dto,
+        int sellerId)
+    {
+        var category =
+            await _unitOfWork.Categories.GetByIdAsync(dto.CategoryId);
 
-            var store =
-                await _unitOfWork.Stores
-                    .GetByIdAsync(dto.StoreId);
+        if (category == null)
+            throw new KeyNotFoundException("Category not found.");
 
-            if (store == null)
-            {
-                throw new KeyNotFoundException(
-                    "Store not found.");
-            }
+        var store =
+            await _unitOfWork.Stores.GetByIdAsync(dto.StoreId);
 
-            if (store.SellerId != sellerId)
-            {
-                throw new UnauthorizedAccessException(
-                    "You are not the owner of this store.");
-            }
+        if (store == null)
+            throw new KeyNotFoundException("Store not found.");
 
-            var product = new Product
-            {
-                Name = dto.Name,
-                Description = dto.Description,
-                Price = dto.Price,
-                StockQuantity = dto.StockQuantity,
-                ImageUrl = dto.ImageUrl,
-                CategoryId = dto.CategoryId,
-                StoreId = dto.StoreId
-            };
+        if (store.SellerId != sellerId)
+            throw new UnauthorizedAccessException(
+                "You are not the owner of this store.");
 
-            await _unitOfWork.Products.AddAsync(product);
-
-            await _unitOfWork.CompleteAsync();
-        }
-
-        public async Task DeleteProductAsync(
-            int id,
-            int sellerId)
+        var product = new Product
         {
-            var product =
-                await _unitOfWork.Products.GetByIdAsync(id);
+            Name = dto.Name,
+            Description = dto.Description,
+            Price = dto.Price,
+            StockQuantity = dto.StockQuantity,
+            ImageUrl = dto.ImageUrl,
+            CategoryId = dto.CategoryId,
+            StoreId = dto.StoreId
+        };
 
-            if (product == null)
-            {
-                throw new KeyNotFoundException(
-                    "Product not found.");
-            }
+        await _unitOfWork.ProductRepository.AddAsync(product);
 
-            var store =
-                await _unitOfWork.Stores
-                    .GetByIdAsync(product.StoreId);
+        await _unitOfWork.CompleteAsync();
+    }
 
-            if (store == null)
-            {
-                throw new KeyNotFoundException(
-                    "Store not found.");
-            }
+    public async Task UpdateProductAsync(
+        int id,
+        UpdateProductDto dto,
+        int sellerId)
+    {
+        var product =
+            await _unitOfWork.ProductRepository.GetByIdAsync(id);
 
-            if (store.SellerId != sellerId)
-            {
-                throw new UnauthorizedAccessException(
-                    "You are not the owner of this product.");
-            }
+        if (product == null)
+            throw new KeyNotFoundException("Product not found.");
 
-            _unitOfWork.Products.Delete(product);
+        var currentStore =
+            await _unitOfWork.Stores.GetByIdAsync(product.StoreId);
 
-            await _unitOfWork.CompleteAsync();
-        }
+        if (currentStore == null)
+            throw new KeyNotFoundException("Store not found.");
 
-        public async Task<IEnumerable<ProductResponseDto>> GetAllAsync()
-        {
-            var products =
-                await _unitOfWork.Products.GetAllAsync();
+        if (currentStore.SellerId != sellerId)
+            throw new UnauthorizedAccessException(
+                "You are not the owner of this product.");
 
-            return products.Select(p => new ProductResponseDto
-            {
-                Id = p.Id,
-                Name = p.Name,
-                Description = p.Description,
-                Price = p.Price,
-                StockQuantity = p.StockQuantity,
-                ImageUrl = p.ImageUrl,
-                CategoryId = p.CategoryId,
-                StoreId = p.StoreId
-            });
-        }
+        var category =
+            await _unitOfWork.Categories.GetByIdAsync(dto.CategoryId);
 
-        public async Task<ProductResponseDto?> GetByIdAsync(int id)
-        {
-            var product =
-                await _unitOfWork.Products.GetByIdAsync(id);
+        if (category == null)
+            throw new KeyNotFoundException("Category not found.");
 
-            if (product == null)
-                return null;
+        var newStore =
+            await _unitOfWork.Stores.GetByIdAsync(dto.StoreId);
 
-            return new ProductResponseDto
-            {
-                Id = product.Id,
-                Name = product.Name,
-                Description = product.Description,
-                Price = product.Price,
-                StockQuantity = product.StockQuantity,
-                ImageUrl = product.ImageUrl,
-                CategoryId = product.CategoryId,
-                StoreId = product.StoreId
-            };
-        }
+        if (newStore == null)
+            throw new KeyNotFoundException("Store not found.");
 
-        public async Task UpdateProductAsync(
-            int id,
-            UpdateProductDto dto,
-            int sellerId)
-        {
-            var product =
-                await _unitOfWork.Products.GetByIdAsync(id);
+        if (newStore.SellerId != sellerId)
+            throw new UnauthorizedAccessException(
+                "You are not the owner of the new store.");
 
-            if (product == null)
-            {
-                throw new KeyNotFoundException(
-                    "Product not found.");
-            }
+        product.Name = dto.Name;
+        product.Description = dto.Description;
+        product.Price = dto.Price;
+        product.StockQuantity = dto.StockQuantity;
+        product.ImageUrl = dto.ImageUrl;
+        product.CategoryId = dto.CategoryId;
+        product.StoreId = dto.StoreId;
 
-            var currentStore =
-                await _unitOfWork.Stores
-                    .GetByIdAsync(product.StoreId);
+        _unitOfWork.ProductRepository.Update(product);
 
-            if (currentStore == null)
-            {
-                throw new KeyNotFoundException(
-                    "Store not found.");
-            }
+        await _unitOfWork.CompleteAsync();
+    }
 
-            if (currentStore.SellerId != sellerId)
-            {
-                throw new UnauthorizedAccessException(
-                    "You are not the owner of this product.");
-            }
+    public async Task DeleteProductAsync(
+        int id,
+        int sellerId)
+    {
+        var product =
+            await _unitOfWork.ProductRepository.GetByIdAsync(id);
 
-            var category =
-                await _unitOfWork.Categories
-                    .GetByIdAsync(dto.CategoryId);
+        if (product == null)
+            throw new KeyNotFoundException("Product not found.");
 
-            if (category == null)
-            {
-                throw new KeyNotFoundException(
-                    "Category not found.");
-            }
+        var store =
+            await _unitOfWork.Stores.GetByIdAsync(product.StoreId);
 
-            var newStore =
-                await _unitOfWork.Stores
-                    .GetByIdAsync(dto.StoreId);
+        if (store == null)
+            throw new KeyNotFoundException("Store not found.");
 
-            if (newStore == null)
-            {
-                throw new KeyNotFoundException(
-                    "Store not found.");
-            }
+        if (store.SellerId != sellerId)
+            throw new UnauthorizedAccessException(
+                "You are not the owner of this product.");
 
-            if (newStore.SellerId != sellerId)
-            {
-                throw new UnauthorizedAccessException(
-                    "You are not the owner of the new store.");
-            }
+        _unitOfWork.ProductRepository.Delete(product);
 
-            product.Name = dto.Name;
-            product.Description = dto.Description;
-            product.Price = dto.Price;
-            product.StockQuantity = dto.StockQuantity;
-            product.ImageUrl = dto.ImageUrl;
-            product.CategoryId = dto.CategoryId;
-            product.StoreId = dto.StoreId;
-
-            _unitOfWork.Products.Update(product);
-
-            await _unitOfWork.CompleteAsync();
-        }
+        await _unitOfWork.CompleteAsync();
     }
 }

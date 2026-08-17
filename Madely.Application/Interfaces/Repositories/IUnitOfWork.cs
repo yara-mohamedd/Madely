@@ -23,6 +23,7 @@ namespace Madely.Application.Interfaces.Repositories
         IGenericRepository<OrderItem> OrderItems { get; }
 
         IOrderRepository OrderRepository { get; }
+        IProductRepository ProductRepository { get; }
         Task<int> CompleteAsync();
         }
     
