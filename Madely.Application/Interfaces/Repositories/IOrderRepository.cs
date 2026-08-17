@@ -10,5 +10,8 @@ namespace Madely.Application.Interfaces.Repositories
             int customerId);
 
         Task AddAsync(Order order);
+        Task<IEnumerable<Order>> GetSellerOrdersAsync(int sellerId);
+        Task<IEnumerable<Order>> GetAllOrdersAsync();
     }
+
 }

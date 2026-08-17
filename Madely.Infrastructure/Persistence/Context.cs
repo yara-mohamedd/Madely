@@ -30,5 +30,6 @@ namespace Madely.Infrastructure.Persistence
 
             modelBuilder.ApplyConfigurationsFromAssembly(typeof(Context).Assembly);
         }
+        public DbSet<Review> Reviews => Set<Review>();
     }
 }

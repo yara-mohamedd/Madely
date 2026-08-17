@@ -25,6 +25,7 @@ namespace Madely.Infrastructure.UnitOfWork
         public IGenericRepository<OrderItem> OrderItems { get; }
 
         public IOrderRepository OrderRepository { get; }
+        public IReviewRepository ReviewRepository { get; }
 
         public UnitOfWork(Context context)
         {
@@ -51,6 +52,8 @@ namespace Madely.Infrastructure.UnitOfWork
 
             OrderRepository = new OrderRepository(context);
 
+
+            ReviewRepository = new ReviewRepository(context);
         }
 
         public async Task<int> CompleteAsync()

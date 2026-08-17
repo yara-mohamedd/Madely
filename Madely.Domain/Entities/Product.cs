@@ -26,5 +26,8 @@ namespace Madely.Domain.Entities
         public int CategoryId { get; set; }
 
         public Category Category { get; set; } = null!;
+
+        public ICollection<Review> Reviews { get; set; }
+    = new List<Review>();
     }
 }

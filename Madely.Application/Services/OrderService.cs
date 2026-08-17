@@ -187,6 +187,111 @@ namespace Madely.Application.Services
                     })
                     .ToList()
             };
+
+
+        }
+        public async Task<IEnumerable<SellerOrderResponseDto>>
+    GetSellerOrdersAsync(int sellerId)
+        {
+            var orders =
+                await _unitOfWork.OrderRepository
+                    .GetSellerOrdersAsync(sellerId);
+
+            return orders.Select(order =>
+            {
+                var sellerItems = order.Items
+                    .Where(item =>
+                        item.Product.Store.SellerId == sellerId)
+                    .ToList();
+
+                return new SellerOrderResponseDto
+                {
+                    OrderId = order.Id,
+
+                    OrderDate = order.OrderDate,
+
+                    Status = order.Status,
+
+                    CustomerName = order.Customer.Name,
+
+                    SellerTotalAmount = sellerItems.Sum(
+                        item => item.UnitPrice * item.Quantity),
+
+                    Items = sellerItems
+                        .Select(item => new SellerOrderItemResponseDto
+                        {
+                            ProductId = item.ProductId,
+
+                            ProductName = item.Product.Name,
+
+                            Quantity = item.Quantity,
+
+                            UnitPrice = item.UnitPrice,
+
+                            TotalPrice =
+                                item.UnitPrice * item.Quantity
+                        })
+                        .ToList()
+                };
+            });
+
+
+        }
+        public async Task<IEnumerable<OrderResponseDto>> GetAllOrdersAsync()
+        {
+            var orders =
+                await _unitOfWork.OrderRepository.GetAllOrdersAsync();
+
+            return orders.Select(MapToDto);
+        }
+
+        public async Task UpdateStatusAsync(
+    int orderId,
+    OrderStatus newStatus)
+        {
+            var order =
+                await _unitOfWork.OrderRepository
+                    .GetByIdWithItemsAsync(orderId);
+
+            if (order == null)
+                throw new KeyNotFoundException("Order not found.");
+
+            if (!IsValidStatusTransition(order.Status, newStatus))
+                throw new InvalidOperationException(
+                    $"Cannot change order status from {order.Status} to {newStatus}.");
+
+            order.Status = newStatus;
+
+            _unitOfWork.Orders.Update(order);
+
+            await _unitOfWork.CompleteAsync();
+        }
+
+        private static bool IsValidStatusTransition(
+    OrderStatus current,
+    OrderStatus next)
+        {
+            return current switch
+            {
+                OrderStatus.Pending =>
+                    next == OrderStatus.Confirmed ||
+                    next == OrderStatus.Cancelled,
+
+                OrderStatus.Confirmed =>
+                    next == OrderStatus.Shipped ||
+                    next == OrderStatus.Cancelled,
+
+                OrderStatus.Shipped =>
+                    next == OrderStatus.Delivered,
+
+                OrderStatus.Delivered =>
+                    false,
+
+                OrderStatus.Cancelled =>
+                    false,
+
+                _ => false
+            };
         }
     }
 }

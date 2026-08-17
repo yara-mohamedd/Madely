@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Madely.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cf9919513cea51978f87e447ba216ceff31fafda")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5a6b700861d4eab21f4737e0265de25d8d65a33a")]
 [assembly: System.Reflection.AssemblyProductAttribute("Madely.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Madely.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

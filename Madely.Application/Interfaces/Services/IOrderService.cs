@@ -1,4 +1,5 @@
 ﻿using Madely.Application.DTOs.Order;
+using Madely.Domain.Enums;
 
 namespace Madely.Application.Interfaces.Services
 {
@@ -16,5 +17,14 @@ namespace Madely.Application.Interfaces.Services
         Task CancelAsync(
             int orderId,
             int customerId);
+        Task<IEnumerable<SellerOrderResponseDto>> GetSellerOrdersAsync(
+    int sellerId);
+
+        Task<IEnumerable<OrderResponseDto>> GetAllOrdersAsync();
+
+        Task UpdateStatusAsync(
+            int orderId,
+            OrderStatus newStatus);
     }
+
 }
