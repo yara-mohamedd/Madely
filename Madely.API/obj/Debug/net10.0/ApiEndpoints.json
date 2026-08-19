@@ -528,5 +528,47 @@
       }
     ],
     "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Madely.API.Controllers.WishlistController",
+    "Method": "GetMyWishlist",
+    "RelativePath": "api/Wishlist",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Madely.API.Controllers.WishlistController",
+    "Method": "Add",
+    "RelativePath": "api/Wishlist/items/{productId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "productId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Madely.API.Controllers.WishlistController",
+    "Method": "Remove",
+    "RelativePath": "api/Wishlist/items/{productId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "productId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
   }
 ]

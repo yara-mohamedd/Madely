@@ -94,6 +94,14 @@ namespace Madely.API
             builder.Services.AddScoped<IReviewRepository, ReviewRepository>();
 
             builder.Services.AddScoped<IReviewService, ReviewService>();
+
+            builder.Services.AddScoped<
+    IWishlistRepository,
+    WishlistRepository>();
+
+            builder.Services.AddScoped<
+                IWishlistService,
+                WishlistService>();
             // =========================================
             // JWT Authentication
             // =========================================

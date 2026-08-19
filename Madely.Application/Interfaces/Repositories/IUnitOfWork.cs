@@ -27,6 +27,8 @@ namespace Madely.Application.Interfaces.Repositories
         Task<int> CompleteAsync();
 
         IReviewRepository ReviewRepository { get; }
+
+        IWishlistRepository WishlistRepository { get; }
     }
     
 }

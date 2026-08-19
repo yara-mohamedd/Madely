@@ -29,5 +29,8 @@ namespace Madely.Domain.Entities
 
         public ICollection<Review> Reviews { get; set; }
     = new List<Review>();
+
+        public ICollection<WishlistItem> WishlistItems { get; set; }
+    = new List<WishlistItem>();
     }
 }

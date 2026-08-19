@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Madely.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5a6b700861d4eab21f4737e0265de25d8d65a33a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+39b1794b46fb9643fb864dfc3e056dca39019fd8")]
 [assembly: System.Reflection.AssemblyProductAttribute("Madely.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Madely.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

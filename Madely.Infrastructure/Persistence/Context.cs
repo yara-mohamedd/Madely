@@ -31,5 +31,9 @@ namespace Madely.Infrastructure.Persistence
             modelBuilder.ApplyConfigurationsFromAssembly(typeof(Context).Assembly);
         }
         public DbSet<Review> Reviews => Set<Review>();
+
+        public DbSet<Wishlist> Wishlists => Set<Wishlist>();
+
+        public DbSet<WishlistItem> WishlistItems => Set<WishlistItem>();
     }
 }

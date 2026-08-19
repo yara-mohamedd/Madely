@@ -171,3 +171,4 @@ C:\Users\ELMOHANDES\source\repos\Madely\Madely.API\obj\Debug\net10.0\Madely.API.
 C:\Users\ELMOHANDES\source\repos\Madely\Madely.API\bin\Debug\net10.0\FluentValidation.dll
 C:\Users\ELMOHANDES\source\repos\Madely\Madely.API\bin\Debug\net10.0\FluentValidation.AspNetCore.dll
 C:\Users\ELMOHANDES\source\repos\Madely\Madely.API\bin\Debug\net10.0\FluentValidation.DependencyInjectionExtensions.dll
+C:\Users\ELMOHANDES\source\repos\Madely\Madely.API\obj\Debug\net10.0\Madely.API.MvcApplicationPartsAssemblyInfo.cs
